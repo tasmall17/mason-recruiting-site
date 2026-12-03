@@ -14,6 +14,9 @@ Live demo (temporary): https://arpa-lab.dev/mason/
 | `site/fonts/` | League Gothic, Barlow, Barlow Condensed (SIL Open Font License, via Fontsource) |
 | `wrangler.jsonc` | Cloudflare Workers settings: serves `site/` as a static site |
 | `CLAUDE.md` | Rules Claude Code follows when you ask it to change the site |
+| `tools/enable-ssh.sh` | Mason runs it: two-way SSH with Timothy over Tailscale (`--undo` turns it off) |
+| `tools/pickup-mason.sh` | Timothy runs it: picks up Mason's key/address and sets up `ssh mason` |
+| `ssh/` | PUBLIC keys and Tailscale addresses only |
 
 ## Put it online with Cloudflare (about 15 minutes)
 
@@ -43,3 +46,10 @@ The email links are wrapped in `<!--email_off-->` … `<!--/email_off-->` so Clo
 - Keep the footer line "Personal page. Views are my own…" (Army guidance for personal accounts).
 - Benefit wording comes from pa.ng.mil (EAP) and nationalguard.com. Keep "Eligibility varies by job, state and service."
 - The page has `<meta name="robots" content="noindex">` so search engines skip it. Remove that line when you want Google to find it.
+
+## SSH with Timothy (optional)
+
+Mason, in a Terminal window: `git pull && bash tools/enable-ssh.sh` (or tell Claude Code "set up SSH with Timothy").
+It adds Timothy's key, turns on Remote Login for your user only (keys only, no passwords), installs Tailscale,
+makes your own key and uploads its public half here. Then share your Mac with Timothy in the Tailscale admin page.
+Turn it off any time: `bash tools/enable-ssh.sh --undo`. Personal Macs only, never a government computer.

@@ -1,0 +1,14 @@
+// Cloudflare Workers config: serves ./site as a static website (no server code).
+// Deploy: npx wrangler login, then npx wrangler deploy
+{
+  "name": "mason-site",
+  "compatibility_date": "2026-12-02",
+  "assets": { "directory": "./site" }
+
+  // To use your own domain (it must be in this Cloudflare account): add a comma after the
+  // "assets" line above, uncomment the block below, replace YOURDOMAIN.com, and deploy again.
+  // "routes": [
+  //   { "pattern": "YOURDOMAIN.com", "custom_domain": true },
+  //   { "pattern": "www.YOURDOMAIN.com", "custom_domain": true }
+  // ]
+}

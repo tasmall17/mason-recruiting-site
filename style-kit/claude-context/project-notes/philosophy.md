@@ -1,0 +1,13 @@
+# Ridge Survey
+
+*A design philosophy.*
+
+**Land as a measured thing.** Ridge Survey treats the ground under a place the way a surveyor's plate does: something drawn line by patient line until it is known. Forms are built from accumulation, never from a single gesture. A mountain is not a shape filled with color; it is two hundred parallel strokes that lean, compress and part where the earth rises. The viewer should feel the hours inside the marks, the steady hand of someone who drew every contour as if the map would be used to cross that ground at night. This is meticulously crafted work, the product of deep expertise in engraving and cartography, and it must read that way from arm's length and from an inch away.
+
+**Space is layered, not flat.** Composition moves in long horizontal bands: sky, far ridge, near ridge, valley floor, water. Each band is a step closer to the viewer and a step darker, so depth comes from value alone. Negative space is the sky, wide and quiet, given room to hold one bright form. Nothing floats without reason; every element sits on the grid of the survey, aligned to the same baseline rhythm that the hatching keeps. Balance is asymmetric but settled, like a valley that has had ten thousand years to find its level.
+
+**Color is earned, and scarce.** The palette is night ground and one metal: a near-black with green in it, a smoke-grey for distance, a warm bone white for paper, and a single gold that appears only where light actually is. Gold is never decoration. It is the sun, the one line of water catching it, the thin rule under a word that matters. Restraint is the point; a single warm note against a cold field carries more than a full spectrum could. Every hue chosen with painstaking calibration so the gold glows instead of shouts.
+
+**Type is part of the instrument.** Words arrive in two voices. One is monumental: tall condensed capitals, stacked tight, set like a carved plate or a stencil on a crate. The other is clinical: small monospaced labels, coordinates, index numbers, tick marks, the quiet apparatus of a field notebook. There are no paragraphs. Large type states; small type locates. Both obey the margins absolutely, never touch an image edge, never crowd one another. Master-level execution means each letter's spacing is tuned by eye, not left to defaults.
+
+**Texture proves the hand.** A faint grain sits over everything, the tooth of heavy paper. Hatching thins toward the light and thickens toward the ground. Registration marks and scale bars frame the piece like a proof pulled from a press. The final object should look labored over: the kind of plate a master engraver would sign only after the fifteenth pass, when nothing more could be removed and nothing was missing.
